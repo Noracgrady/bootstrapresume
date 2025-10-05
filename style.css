@@ -1,0 +1,47 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+
+
+#header { background-color: white; }
+#header {font-weight: lighter ;}
+h1 {font-weight: bold; }
+
+h2 { text-decoration: underline; }
+
+
+
+.container { border: 5px dotted #8b0000 }
+
+
+body { background-color: #f7dddb; }
+
+h1 { font-family: "Dosis", sans-serif }
+
+h2 { font-family: "Dosis", sans-serif }
+
+p, li, a { font-family: "Dosis", sans-serif }
+
+h2 { text-align: center; }
+h2 { margin-top: 50px; margin-bottom: 50px }
+
+h1, h2 {color: #8b0000 }
+
+h2 { text-transform: uppercase;
+     letter-spacing: 7px; 
+     font-size: 18px; }
+
+a {
+	color: #8b0000;
+	background-color: #ecaaa6 ;
+	font-weight: bold; }
+
+/* unvisited link */
+a:link {color: #8b0000;}
+
+/* visited link */
+a:visited {color: #000000;}
+
+/* mouse over link */
+a:hover {color: hotpink;}
+
+/* selected link */
+a:active {color: #FFFFFF;}
